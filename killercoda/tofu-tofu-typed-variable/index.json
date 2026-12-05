@@ -1,0 +1,24 @@
+{
+  "title": "OpenTofu: typed variables",
+  "description": "Declare a number variable and pass it text to see OpenTofu stop before it changes anything.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Feed a number variable some text",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}

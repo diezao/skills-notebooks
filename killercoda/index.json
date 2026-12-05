@@ -1,0 +1,26 @@
+{
+  "description": "Maps Skills Lab course/lab-id to the Killercoda scenario folder in this directory. The public URL is url_template with {folder} replaced; replace <creator> with the Killercoda creator name once the owner has synced this repository.",
+  "url_template": "https://killercoda.com/<creator>/scenario/{folder}",
+  "scenarios": {
+    "bash/bash-pipefail": "bash-bash-pipefail",
+    "bash/bash-spaces": "bash-bash-spaces",
+    "cicd/cicd-artifact-hash": "cicd-cicd-artifact-hash",
+    "cloud/containers-run": "cloud-containers-run",
+    "cloud/containers-build": "cloud-containers-build",
+    "cloud/containers-network": "cloud-containers-network",
+    "defensive-security/defensive-failed-logins": "defensive-security-defensive-failed-logins",
+    "git/git-log-messages": "git-git-log-messages",
+    "git/git-merge-conflict": "git-git-merge-conflict",
+    "linux/linux-modes": "linux-linux-modes",
+    "linux/linux-log-count": "linux-linux-log-count",
+    "linux/linux-process-state": "linux-linux-process-state",
+    "network/network-resolve": "network-network-resolve",
+    "network/network-pcap-count": "network-network-pcap-count",
+    "tofu/tofu-plan": "tofu-tofu-plan",
+    "tofu/tofu-state": "tofu-tofu-state",
+    "tofu/tofu-typed-variable": "tofu-tofu-typed-variable",
+    "kubernetes-ops/kube-three-replicas": "kubernetes-ops-kube-three-replicas",
+    "kubernetes-ops/kube-requests": "kubernetes-ops-kube-requests",
+    "kubernetes-ops/kube-rollback": "kubernetes-ops-kube-rollback"
+  }
+}
