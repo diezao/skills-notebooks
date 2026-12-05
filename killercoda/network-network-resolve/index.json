@@ -1,0 +1,24 @@
+{
+  "title": "Network: ask the resolver",
+  "description": "Ask the machine’s resolver for the IPv4 address of example.com, the reserved demonstration domain.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Resolve a name to an IPv4 address",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}

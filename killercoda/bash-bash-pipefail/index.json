@@ -1,0 +1,24 @@
+{
+  "title": "Bash: pipelines that fail quietly",
+  "description": "Run the same failing pipeline twice, once with and once without pipefail, and compare the exit status.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Compare two exit statuses",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}

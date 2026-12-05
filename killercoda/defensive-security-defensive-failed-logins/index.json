@@ -1,0 +1,24 @@
+{
+  "title": "Defensive security: spot a noisy address",
+  "description": "Build a synthetic SSH log and use a shell pipeline to find which address failed to log in most often.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Find the address with most failed logins",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}

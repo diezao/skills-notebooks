@@ -1,0 +1,24 @@
+{
+  "title": "Kubernetes: resource requests",
+  "description": "Give the Deployment CPU and memory requests so the scheduler can place its Pods, then read them back.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Set CPU and memory requests",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "kubernetes-kubeadm-1node"
+  }
+}

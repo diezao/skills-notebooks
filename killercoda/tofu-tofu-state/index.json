@@ -1,0 +1,24 @@
+{
+  "title": "OpenTofu: apply and read the state",
+  "description": "Apply the configuration, list what OpenTofu now tracks and confirm that a second plan finds nothing to do.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Apply, list the state, plan again",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}

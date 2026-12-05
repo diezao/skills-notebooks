@@ -1,0 +1,24 @@
+{
+  "title": "Git: read a merge conflict",
+  "description": "Make two branches change the same line, merge them and read the conflict state before you resolve it.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Merge two branches that disagree",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}

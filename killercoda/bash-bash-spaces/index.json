@@ -1,0 +1,24 @@
+{
+  "title": "Bash: file names with spaces",
+  "description": "Loop over file names that contain spaces the safe way and the unsafe way, and count the iterations.",
+  "details": {
+    "intro": {
+      "text": "intro.md",
+      "background": "background.sh",
+      "foreground": "foreground.sh"
+    },
+    "steps": [
+      {
+        "title": "Loop safely and unsafely",
+        "text": "step1/text.md",
+        "verify": "step1/verify.sh"
+      }
+    ],
+    "finish": {
+      "text": "finish.md"
+    }
+  },
+  "backend": {
+    "imageid": "ubuntu"
+  }
+}
