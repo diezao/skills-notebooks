@@ -1,0 +1,47 @@
+{
+  "python/python-mean-count": {
+    "en": "labs/python/python-mean-count.ipynb",
+    "es": "labs/python/python-mean-count.es.ipynb",
+    "fr": "labs/python/python-mean-count.fr.ipynb"
+  },
+  "python/python-pytest": {
+    "en": "labs/python/python-pytest.ipynb",
+    "es": "labs/python/python-pytest.es.ipynb",
+    "fr": "labs/python/python-pytest.fr.ipynb"
+  },
+  "ml/ml-iris-split": {
+    "en": "labs/ml/ml-iris-split.ipynb",
+    "es": "labs/ml/ml-iris-split.es.ipynb",
+    "fr": "labs/ml/ml-iris-split.fr.ipynb"
+  },
+  "ml/ml-iris-accuracy": {
+    "en": "labs/ml/ml-iris-accuracy.ipynb",
+    "es": "labs/ml/ml-iris-accuracy.es.ipynb",
+    "fr": "labs/ml/ml-iris-accuracy.fr.ipynb"
+  },
+  "llm-eval/llmeval-ranking": {
+    "en": "labs/llm-eval/llmeval-ranking.ipynb",
+    "es": "labs/llm-eval/llmeval-ranking.es.ipynb",
+    "fr": "labs/llm-eval/llmeval-ranking.fr.ipynb"
+  },
+  "llm-eval/llmeval-leak": {
+    "en": "labs/llm-eval/llmeval-leak.ipynb",
+    "es": "labs/llm-eval/llmeval-leak.es.ipynb",
+    "fr": "labs/llm-eval/llmeval-leak.fr.ipynb"
+  },
+  "gpu/gpu-speedup": {
+    "en": "labs/gpu/gpu-speedup.ipynb",
+    "es": "labs/gpu/gpu-speedup.es.ipynb",
+    "fr": "labs/gpu/gpu-speedup.fr.ipynb"
+  },
+  "qiskit/qiskit-endianness": {
+    "en": "labs/qiskit/qiskit-endianness.ipynb",
+    "es": "labs/qiskit/qiskit-endianness.es.ipynb",
+    "fr": "labs/qiskit/qiskit-endianness.fr.ipynb"
+  },
+  "qiskit/qiskit-bell-counts": {
+    "en": "labs/qiskit/qiskit-bell-counts.ipynb",
+    "es": "labs/qiskit/qiskit-bell-counts.es.ipynb",
+    "fr": "labs/qiskit/qiskit-bell-counts.fr.ipynb"
+  }
+}
