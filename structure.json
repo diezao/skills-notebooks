@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "path": "examples/external-practice/killercoda/linux-log"
+    },
+    {
+      "path": "examples/external-practice/killercoda/kubernetes-readiness"
+    },
+    {
+      "path": "examples/external-practice/killercoda/linux-files-permissions"
+    },
+    {
+      "path": "examples/external-practice/killercoda/linux-processes"
+    },
+    {
+      "path": "examples/external-practice/killercoda/linux-shell-script"
+    },
+    {
+      "path": "examples/external-practice/killercoda/network-basics"
+    },
+    {
+      "path": "examples/external-practice/killercoda/docker-containers"
+    },
+    {
+      "path": "examples/external-practice/killercoda/kubernetes-config-service"
+    },
+    {
+      "path": "examples/external-practice/killercoda/git-history-merge"
+    },
+    {
+      "path": "examples/external-practice/killercoda/slurm-job-array"
+    }
+  ]
+}
