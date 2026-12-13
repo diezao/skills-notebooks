@@ -14,6 +14,8 @@ Open a notebook in Colab, or download the linked notebook and run it locally wit
 | Bell-pair parity | Compare X- and Z-basis distributions with a Qiskit simulator. | [Source](examples/qiskit-bell/bell-parity.ipynb) · [Colab](https://colab.research.google.com/github/diezao/skills-notebooks/blob/main/examples/qiskit-bell/bell-parity.ipynb) |
 | Classifier threshold | Compare predicted classes with reference labels at different thresholds. | [Source](examples/notebooks/classifier-threshold.ipynb) · [Colab](https://colab.research.google.com/github/diezao/skills-notebooks/blob/main/examples/notebooks/classifier-threshold.ipynb) |
 
+Note: `docs/drafts/foundations/python-instrument-log.ipynb` is a temporary copy kept so the live Skills Lab Colab link keeps working. It will be removed once that link points to `examples/notebooks/python-instrument-log.ipynb`.
+
 ## Skills Lab Colab labs
 
 The [labs](labs/README.md) folder has one ready-to-run notebook per Colab lab of Diezao Skills Lab, in English, Spanish and French, each with starter code, a `TODO` to complete and a self-check. The machine-readable list is [labs/index.json](labs/index.json).
