@@ -9,7 +9,7 @@ Open a notebook in Colab, or download the linked notebook and run it locally wit
 | Lab | Practice | Notebook |
 | --- | --- | --- |
 | Instrument thresholds | Predict and count readings above a threshold. | [Source](examples/notebooks/instrument-threshold.ipynb) · [Colab](https://colab.research.google.com/github/diezao/skills-notebooks/blob/main/examples/notebooks/instrument-threshold.ipynb) |
-| Instrument log | Separate valid and invalid readings and summarize the result. | [Source](docs/drafts/foundations/python-instrument-log.ipynb) · [Colab](https://colab.research.google.com/github/diezao/skills-notebooks/blob/main/docs/drafts/foundations/python-instrument-log.ipynb) |
+| Instrument log | Separate valid and invalid readings and summarize the result. | [Source](examples/notebooks/python-instrument-log.ipynb) · [Colab](https://colab.research.google.com/github/diezao/skills-notebooks/blob/main/examples/notebooks/python-instrument-log.ipynb) |
 | Matrix device | Verify a matrix product on CPU or on CUDA if available. | [Source](examples/notebooks/matrix-device.ipynb) · [Colab](https://colab.research.google.com/github/diezao/skills-notebooks/blob/main/examples/notebooks/matrix-device.ipynb) |
 | Bell-pair parity | Compare X- and Z-basis distributions with a Qiskit simulator. | [Source](examples/qiskit-bell/bell-parity.ipynb) · [Colab](https://colab.research.google.com/github/diezao/skills-notebooks/blob/main/examples/qiskit-bell/bell-parity.ipynb) |
 | Classifier threshold | Compare predicted classes with reference labels at different thresholds. | [Source](examples/notebooks/classifier-threshold.ipynb) · [Colab](https://colab.research.google.com/github/diezao/skills-notebooks/blob/main/examples/notebooks/classifier-threshold.ipynb) |
